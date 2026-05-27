@@ -1,5 +1,11 @@
 {
-  "buildCommand": "",
-  "outputDirectory": ".",
-  "cleanUrls": true
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "functions": {
+    "api/v1/chat/completions.js": {
+      "memory": 512,
+      "maxDuration": 30
+    }
+  }
 }
