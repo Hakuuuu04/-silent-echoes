@@ -1,0 +1,10 @@
+{
+  "name": "silent-echoes",
+  "version": "1.0.0",
+  "description": "寂静回声 - 心理悬疑文字冒险游戏",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {}
+}
